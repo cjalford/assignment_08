@@ -41,7 +41,7 @@ WORK_ENDS_BY = 15.5       # hour: weekday visits before this are during work
 EVENING_ENDS_BY = 19.5    # hour: weekday visits before this are the commute home
 NEAR_HOME_KM = 3.0        # km: a visit this close to home is "near home"
 NEAR_WORK_KM = 2.0        # km: a visit this close to work is "near work"
-ON_ROUTE_KM = 1.0         # km: a detour this small is "on the way" between home and work
+ON_ROUTE_KM = 1.0  # km: a detour this small is "on the way" between home and work
 
 
 def classify_visits(visits: pd.DataFrame) -> pd.DataFrame:
